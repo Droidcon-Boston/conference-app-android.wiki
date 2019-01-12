@@ -1,1 +1,4 @@
-Welcome to the conference-app-android wiki!
+Welcome to the Droicon Boston app wiki!
+
+* Push Notifications
+* Firebase Backend

@@ -15,4 +15,4 @@ The entire database is cached client-side automatically by Firebase and any serv
 
 (Contributor and Speakers images)[https://console.firebase.google.com/project/droidcon-bos/storage/droidcon-bos.appspot.com/files] are also stored on Firebase.  These are cached by Picasso when the user uses the app.
 
-(Firebase Crashlytics)[https://console.firebase.google.com/project/droidcon-bos/crashlytics/app/android:com.mentalmachines.droidcon_boston/issues] is also enabled in the app.
+[Firebase Crashlytics](https://console.firebase.google.com/project/droidcon-bos/crashlytics/app/android:com.mentalmachines.droidcon_boston/issues) is also enabled in the app.

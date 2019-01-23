@@ -1,3 +1,9 @@
+## Slides Up
+- https://apidocs.slidesup.com/docs/getting-started-overview.html
+- https://medium.com/slidesup-stories/build-your-next-conference-app-in-half-the-time-ff40cc0fc374
+
+## Firebase
+
 The app currently uses Firebase Realtime DB (Firestore was in Beta when the decision had to be made about what database to use...looks like it's still in beta as of Jan 2019).  
 
 Data is exported from [SlidesUp](https://slidesup.com/) and then the data is manually imported using the Firebase console (more details on this process in [this blog article](https://medium.com/@kenkyee/using-kotlin-kscript-for-preprocessing-data-1dbff4eae292)).  Some data was also imported from spreadsheet CSV files because it wasn't put into Firebase.  The scripts referenced in that article generated the JSON data after massaging the data a bit to make the info more useful for the apps.
